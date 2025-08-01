@@ -13,25 +13,25 @@
     <h3>GRACIAS POR DEJAR SUS DATOS</h3>
 
     <div class="form-box">
-        <form>
+        <form id="survey-form">
             <div class="form-group">
                 <label for="nombre">Name</label>
-                <input type="text" id="nombre" name="nombre" placeholder="Please enter your name" required>
+                <input type="text" id="nombre" name="nombre" placeholder="Please enter your name" >
             </div>
 
             <div class="form-group">
                 <label for="correo">Email</label>
-                <input type="email" id="correo" name="correo" placeholder="Please enter your email" required>
+                <input type="email" id="correo" name="correo" placeholder="Please enter your email">
             </div>
 
             <div class="form-group">
                 <label for="edad">Age</label>
-                <input type="number" id="edad" name="edad" placeholder="Please enter your age" required>
+                <input type="number" id="edad" name="edad" placeholder="Please enter your age" >
             </div>
 
             <div class="form-group">
                 <label for="opcion">Choose an option</label>
-                <select id="opcion" name="opcion" required>
+                <select id="opcion" name="opcion" >
                     <option>Select One Option</option>
                     <option>Option 1</option>
                     <option>Option 2</option>
@@ -50,7 +50,7 @@
 
             <div class="form-group">
                 <label for="autoFavorito">What is your favorite car brand?</label>
-                <select id="autoFavorito" name="autoFavorito" required>
+                <select id="autoFavorito" name="autoFavorito">
                     <option>Select One Option</option>
                     <option>Toyota</option>
                     <option>Ford</option>
@@ -77,11 +77,18 @@
             </div>
 
             <div class="form-group">
-                <button type="submit">Submit</button>
+                <button type="submit" id="submit" value="Submit">Submit</button>
             </div>
         </form>
     </div>
-
+<div id="modal-success" class="modal hidden">
+    <div class="modal-content" >
+        <h2>Datos enviados con exito </h2>
+        <button id="close-modal">cerrar</button>
+    </div>
+</div>
 </body>
+<script type= "module" src="../_JS/main.js"></script>
+
 
 </html>
